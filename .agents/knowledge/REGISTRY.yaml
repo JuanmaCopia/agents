@@ -1,0 +1,13 @@
+domains:
+  - id: installer-safety
+    summary: Read when changing how init or remove reads, writes, deletes, or follows paths in a target repository.
+    files:
+      - installer/safety.md
+  - id: product-scope
+    summary: Read when adding a feature, flag, module, install target, or dependency, or when editing the shipped payload or README.
+    files:
+      - product/scope.md
+  - id: validation
+    summary: Read when adding tests, changing the build or test scripts, or validating a change beyond npm test.
+    files:
+      - testing/validation.md

@@ -1,0 +1,58 @@
+{
+  "name": "@juancopia/agents",
+  "version": "1.0.0",
+  "description": "Install repository-knowledge instructions and the curate-knowledge skill into any project for Claude Code, Codex, Cursor, Antigravity, and OpenCode",
+  "keywords": [
+    "agents",
+    "ai",
+    "coding-agent",
+    "agents-md",
+    "skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity",
+    "opencode"
+  ],
+  "homepage": "https://github.com/JuanmaCopia/agents#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanmaCopia/agents.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JuanmaCopia/agents/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agents": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "modules",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "prepack": "npm run build",
+    "pretest": "npm run typecheck && npm run build",
+    "test": "node --import tsx --test \"test/**/*.test.ts\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

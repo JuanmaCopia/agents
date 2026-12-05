@@ -1,0 +1,29 @@
+# Example of .agents/knowledge/REGISTRY.yaml.
+#
+# Agents read this file before each task and open only the files whose summary
+# matches the work, so each summary names the work that needs the domain, not
+# what its files say. Paths are relative to .agents/knowledge/. An optional
+# `# read ...` comment routes within a domain that has several files.
+#
+# The curate-knowledge skill creates and maintains the real file; this one only
+# shows the shape.
+
+domains:
+  - id: engineering
+    summary: Read when changing application code, its tests, or the build and release pipeline.
+    files:
+      - engineering/architecture.md  # read before adding a module or crossing a layer boundary
+      - engineering/testing.md  # read when writing or changing tests
+      - engineering/releases.md  # read when touching CI, versioning, or publishing
+
+  - id: product
+    summary: Read when deciding user-facing behavior, wording, pricing, or what is in scope.
+    files:
+      - product/principles.md
+      - product/rejected-ideas.md  # read before proposing a feature
+
+  - id: operations
+    summary: Read when deploying, changing infrastructure or secrets, or handling an incident.
+    files:
+      - operations/deploys.md
+      - operations/incidents.md  # read while an incident is open
